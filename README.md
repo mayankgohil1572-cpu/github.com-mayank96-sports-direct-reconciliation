@@ -78,5 +78,5 @@ Built as a **proof-of-work portfolio piece** to demonstrate real accounting and 
 
 **Mayank Gohel** — Business Consultant | London, UK  
 🔗 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)  
-📧 your.email@gmail.com  
+📧 gohelmayank9@gmail.com  
 *Skilled Worker visa eligible (PSW) · SOC 2423 · Available immediately*
